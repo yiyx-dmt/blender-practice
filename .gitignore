@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Blender backup files
+*.blend1
+*.blend2
+*.blend3
